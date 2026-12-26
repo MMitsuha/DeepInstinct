@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="DeepInstinct — Pre-entry TLS callback allocation PoC for EDR study">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#13080D"/>
+      <stop offset="52%" stop-color="#1C0C14"/>
+      <stop offset="100%" stop-color="#140910"/>
+    </linearGradient>
+    <radialGradient id="glow-rose" cx="17%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.26"/>
+      <stop offset="60%" stop-color="#E11D48" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-amber" cx="85%" cy="72%" r="46%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.20"/>
+      <stop offset="65%" stop-color="#D97706" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#F43F5E" stop-opacity="0.9"/>
+      <stop offset="56%" stop-color="#FB7185" stop-opacity="0.85"/>
+      <stop offset="86%" stop-color="#F59E0B" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFF1F2"/>
+      <stop offset="65%" stop-color="#FECDD3"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+    <linearGradient id="emblem-stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#591C2B" fill-opacity="0.5"/>
+    </pattern>
+    <clipPath id="frame-clip">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <rect width="1200" height="320" fill="url(#bg-dark)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow-rose)"/>
+    <rect width="1200" height="320" fill="url(#glow-amber)"/>
+
+    <rect x="0" y="0" width="1200" height="2" fill="url(#accent-line)"/>
+    <rect x="0" y="318" width="1200" height="2" fill="url(#accent-line)" opacity="0.5"/>
+
+    <!-- Bespoke Left Emblem: Security Radar Ring & Pre-Entry TLS Callback Arc -->
+    <g transform="translate(130, 160)">
+      <!-- Outer segmented radar ring -->
+      <circle cx="0" cy="0" r="62" fill="#1A0B12" fill-opacity="0.86" stroke="#F43F5E" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="14 6"/>
+      <circle cx="0" cy="0" r="44" fill="none" stroke="#F59E0B" stroke-opacity="0.3" stroke-width="1.2"/>
+
+      <!-- Main execution horizontal baseline (Loader -> EP -> main) -->
+      <line x1="-54" y1="16" x2="54" y2="16" stroke="#64748B" stroke-opacity="0.6" stroke-width="1.6" stroke-dasharray="4 3"/>
+
+      <!-- Pre-entry TLS bypass arc above baseline -->
+      <path d="M-42,16 C-34,-34 34,-34 42,16" fill="none" stroke="url(#emblem-stroke)" stroke-width="2.4"/>
+
+      <!-- Shield/Monitor center checkpoint -->
+      <polygon points="0,-6 14,4 10,24 0,30 -10,24 -14,4" fill="#2A0E19" stroke="#FB7185" stroke-width="1.5"/>
+      <circle cx="0" cy="11" r="3.5" fill="#F43F5E"/>
+
+      <!-- Pre-entry TLS node at apex -->
+      <rect x="-24" y="-39" width="48" height="18" rx="4" fill="#3B0D1D" stroke="#F59E0B" stroke-width="1.4"/>
+      <text x="0" y="-26.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#FDE68A">TLS</text>
+
+      <!-- Start & End Timeline Nodes -->
+      <circle cx="-42" cy="16" r="4" fill="#FB7185"/>
+      <circle cx="42" cy="16" r="4" fill="#F59E0B"/>
+    </g>
+
+    <!-- Center Typography -->
+    <g transform="translate(232, 8)">
+      <text x="0" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#FB7185">WINDOWS PE TLS RESEARCH POC</text>
+      <text x="0" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="1" fill="url(#wordmark)">DeepInstinct</text>
+      <text x="0" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#FDA4AF">Pre-entry TLS callback allocation PoC for EDR study</text>
+
+      <!-- Capability Pills -->
+      <g transform="translate(0, 224)" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+        <rect x="0" y="0" width="128" height="28" rx="6" fill="#350E1B" stroke="#F43F5E" stroke-opacity="0.55"/>
+        <text x="64" y="14.5" text-anchor="middle" dominant-baseline="central" fill="#FECDD3">TLS Callback</text>
+
+        <rect x="140" y="0" width="136" height="28" rx="6" fill="#2E1C0B" stroke="#F59E0B" stroke-opacity="0.55"/>
+        <text x="208" y="14.5" text-anchor="middle" dominant-baseline="central" fill="#FDE68A">lazy_importer</text>
+
+        <rect x="288" y="0" width="168" height="28" rx="6" fill="#26121A" stroke="#FB7185" stroke-opacity="0.45"/>
+        <text x="372" y="14.5" text-anchor="middle" dominant-baseline="central" fill="#FDA4AF">Security Research</text>
+      </g>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="868" y1="48" x2="868" y2="272" stroke="#3D1724" stroke-width="1.2"/>
+
+    <!-- Right Visual Panel: Exact TLS Callback Mechanism -->
+    <g transform="translate(894, 50)" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11.5">
+      <rect x="0" y="0" width="276" height="220" rx="10" fill="#170A10" fill-opacity="0.92" stroke="#451927" stroke-width="1"/>
+      <text x="14" y="24" fill="#FB7185" font-weight="600">#pragma const_seg(".CRT$XLF")</text>
+      <text x="14" y="44" fill="#FDE68A">/section:.data,RWE</text>
+      <text x="14" y="64" fill="#CBD5E1">tls_callback = data + 0x430</text>
+
+      <line x1="14" y1="80" x2="262" y2="80" stroke="#451927" stroke-width="1"/>
+
+      <text x="14" y="102" fill="#FDA4AF">[1] Loader -&gt; TLS (Pre-EP)</text>
+      <text x="14" y="124" fill="#FDE68A">[2] VirtualAlloc(0x190000000)</text>
+      <text x="14" y="146" fill="#E2E8F0">[3] main() -&gt; memcpy(83714B)</text>
+      <text x="14" y="168" fill="#FB7185">[4] ((int(*)())buf)()</text>
+      <text x="14" y="190" fill="#94A3B8">[5] VirtualFree(MEM_RELEASE)</text>
+      <text x="14" y="208" fill="#64748B">AGPL-3.0 | Isolated Lab Only</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="none" stroke="#451927" stroke-width="1.2"/>
+</svg>
